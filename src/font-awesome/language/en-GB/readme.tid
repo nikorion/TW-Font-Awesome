@@ -1,0 +1,39 @@
+title: $:/plugins/nikorion/font-awesome/language/en-GB/readme
+type: text/vnd.tiddlywiki
+
+!! Overview
+
+The icons of Font Awesome Free 7.3.1 in the wiki: nearly 2,000 icons, as a font. The font is part of the plugin, so the icons also show offline.
+
+|!Macro |!Style |!Example |!Result |
+|`fas` |solid |`<<fas flag>>` |<<fas flag>> |
+|`far` |regular |`<<far eye>>` |<<far eye>> |
+|`fab` |brands |`<<fab github>>` |<<fab github>> |
+
+Find an icon and its name in the [[Font Awesome icon search|https://fontawesome.com/search?ic=free]].
+
+!! Size
+
+The second parameter multiplies the size of the text, from 1 to 10. The default is 2.
+
+|`<<fas tag 1>>` |<<fas tag 1>> |
+|`<<fas tag>>` |<<fas tag>> |
+|`<<fas tag 3>>` |<<fas tag 3>> |
+
+!! Animation, rotation and other effects
+
+Write the class of the effect after the name, or use the classes in HTML:
+
+|`<<fas "bell fa-shake">>` |<<fas "bell fa-shake">> |
+|`<<fas "arrow-up fa-rotate-90">>` |<<fas "arrow-up fa-rotate-90">> |
+|`<span class="fas fa-bell"></span>` |<span class="fas fa-bell"></span> |
+
+The [[Font Awesome styling guide|https://docs.fontawesome.com/web/style/styling]] lists all of them. Animations stop when the system asks for reduced motion.
+
+!! Coming from TW5FontAwesome
+
+This plugin replaces [[TW5FontAwesome|https://github.com/thediveo/TW5FontAwesome]] by ~TheDiveO, stopped at Font Awesome 5. Icon names of version 5 still work. It does not add icons in front of links, and has no `fa-lbox`, `fa-lbadge` or `fa-clear` macro. Disable or delete the other plugin.
+
+!! Credits
+
+Icons by [[Font Awesome|https://fontawesome.com]]. Plugin developed with assistance from Anthropic Claude for code, review and documentation.

@@ -1,0 +1,39 @@
+title: $:/plugins/nikorion/font-awesome/language/fr-FR/readme
+type: text/vnd.tiddlywiki
+
+!! Aperçu
+
+Les icônes de Font Awesome Free 7.3.1 dans le wiki : près de 2 000 icônes, sous forme de police. La police fait partie du plugin, donc les icônes s’affichent aussi hors ligne.
+
+|!Macro |!Style |!Exemple |!Résultat |
+|`fas` |plein |`<<fas flag>>` |<<fas flag>> |
+|`far` |contour |`<<far eye>>` |<<far eye>> |
+|`fab` |marques |`<<fab github>>` |<<fab github>> |
+
+Cherchez une icône et son nom dans la [[recherche d’icônes de Font Awesome|https://fontawesome.com/search?ic=free]] (en anglais).
+
+!! Taille
+
+Le second paramètre multiplie la taille du texte, de 1 à 10. La valeur par défaut est 2.
+
+|`<<fas tag 1>>` |<<fas tag 1>> |
+|`<<fas tag>>` |<<fas tag>> |
+|`<<fas tag 3>>` |<<fas tag 3>> |
+
+!! Animation, rotation et autres effets
+
+Écrivez la classe de l’effet après le nom, ou employez les classes en HTML :
+
+|`<<fas "bell fa-shake">>` |<<fas "bell fa-shake">> |
+|`<<fas "arrow-up fa-rotate-90">>` |<<fas "arrow-up fa-rotate-90">> |
+|`<span class="fas fa-bell"></span>` |<span class="fas fa-bell"></span> |
+
+Le [[guide des styles de Font Awesome|https://docs.fontawesome.com/web/style/styling]] (en anglais) les présente tous. Les animations s’arrêtent si le système demande de réduire les mouvements.
+
+!! Venir de TW5FontAwesome
+
+Ce plugin remplace [[TW5FontAwesome|https://github.com/thediveo/TW5FontAwesome]] de ~TheDiveO, arrêté à Font Awesome 5. Les noms d’icônes de la version 5 fonctionnent toujours. Il n’ajoute pas d’icône devant les liens et n’a pas les macros `fa-lbox`, `fa-lbadge` et `fa-clear`. Désactivez ou supprimez l’autre plugin.
+
+!! Crédits
+
+Icônes de [[Font Awesome|https://fontawesome.com]]. Plugin développé avec l’aide d’Anthropic Claude pour le code, la relecture et la documentation.
