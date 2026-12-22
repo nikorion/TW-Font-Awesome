@@ -23,7 +23,16 @@ Il remplace [TW5FontAwesome](https://github.com/thediveo/TW5FontAwesome) de TheD
 
 ## Installation
 
-Le plugin n’est pas encore publié. Construisez-le (voir plus bas), puis glissez `dist/TW-Font-Awesome-Plugin.json` sur le wiki. Il nécessite TiddlyWiki 5.3.0 ou plus récent.
+**Démo en ligne** : [nikorion.github.io/TW-Font-Awesome](https://nikorion.github.io/TW-Font-Awesome/), pour essayer le plugin avant de l’installer.
+
+**Depuis la bibliothèque de plugins nikorion** (TiddlyWiki propose ensuite chaque nouvelle version en mise à jour) :
+
+1. Sur [nikorion.github.io/TW-Plugin-Library](https://nikorion.github.io/TW-Plugin-Library/), glissez le bouton **Bibliothèque de plugins nikorion** sur votre wiki (une fois par wiki).
+2. Ouvrez *Panneau de configuration → Plugins → Obtenir d’autres plugins → Ouvrir la bibliothèque de plugins*, choisissez l’onglet nikorion et installez **Font Awesome**.
+
+**À la main** : téléchargez [`TW-Font-Awesome-Plugin.json`](https://nikorion.github.io/TW-Font-Awesome/TW-Font-Awesome-Plugin.json) et glissez-le sur votre wiki.
+
+Le plugin nécessite TiddlyWiki 5.3.0 ou plus récent.
 
 ## Développement
 
@@ -45,7 +54,9 @@ Une nouvelle version majeure peut retirer ou redessiner des icônes : vérifiez
 
 ## Crédits
 
-Icônes, polices et feuilles de style de [Font Awesome](https://fontawesome.com). Développé avec l’aide d’Anthropic Claude pour le code, la relecture et la documentation.
+Icônes, polices et feuilles de style de [Font Awesome](https://fontawesome.com). Ce plugin n’est pas officiel : il n’est ni réalisé ni approuvé par Fonticons, la société qui édite Font Awesome. Les icônes de marques restent les marques de leurs propriétaires.
+
+Développé avec l’aide d’Anthropic Claude pour le code, la relecture et la documentation.
 
 ## Licence
 
