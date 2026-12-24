@@ -3,7 +3,6 @@
   "plugins": [
     "nikorion/font-awesome",
     "tiddlywiki/highlight",
-    "nikorion/scroll-layout",
     "nikorion/math",
     "nikorion/font-manager",
     "nikorion/detect-language",
