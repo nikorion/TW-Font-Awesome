@@ -46,6 +46,8 @@ pnpm build    # dist/TW-Font-Awesome-Plugin.json et docs/ (wiki de démo)
 
 La commande `pnpm build` seule a besoin de la variable `TIDDLYWIKI_PLUGIN_PATH` : faites-la pointer sur `../tw-dev/.state/TW-Font-Awesome/plugins`, créé par `pnpm dev`.
 
+Le wiki de dev prend le thème Folio dans les sources locales de [TW-Themes](https://github.com/nikorion/TW-Themes). La démo ne le contient pas : elle charge le thème publié à son ouverture (`demo/online-theme.tid`), et s’ouvre avec Vanilla si elle n’y parvient pas.
+
 ## Mettre à jour Font Awesome
 
 Lancez `pnpm update:fontawesome`. La commande met à jour le paquet npm `@fortawesome/fontawesome-free`, reconstruit `styles/font-awesome.css`, copie la licence, met à jour la version dans les tiddlers readme et licence, puis construit le plugin. Ne modifiez jamais la feuille de style à la main.
