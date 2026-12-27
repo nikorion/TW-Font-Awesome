@@ -4,6 +4,8 @@
     "nikorion/font-awesome",
     "tiddlywiki/highlight",
     "nikorion/math",
+    "nikorion/components",
+    "nikorion/highlight-languages",
     "nikorion/folio",
     "nikorion/palettes",
     "nikorion/fonts",
